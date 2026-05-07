@@ -1,0 +1,25 @@
+name: 'mfi_dbt_project'
+version: '1.0'
+config-version: 2
+
+profile: 'mfi_dbt_project'
+
+model-paths: ["models"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+
+models:
+  mfi_dbt_project:
+
+    examples:
+      +enabled: false
+    marts:
+      +materialized: view
+      +schema: marts
+
+    kpis:
+      +materialized: view
+      +schema: kpis 
+    
