@@ -1,0 +1,10 @@
+Django
+djangorestframework
+psycopg2-binary
+django-cors-headers
+python-decouple
+gunicorn
+pandas
+sqlalchemy
+dbt-core==1.8.8  
+dbt-postgres==1.8.2

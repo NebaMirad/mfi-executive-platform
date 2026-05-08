@@ -1,0 +1,12 @@
+mfi_dbt_project:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "postgres"
+      user: mfi_admin
+      password: mfi_secure_2026
+      port: 5432
+      dbname: mfi_executive
+      schema: marts
+      threads: 1
