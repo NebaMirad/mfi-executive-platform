@@ -1,8 +1,0 @@
-postgres_data/
-__pycache__/
-*.pyc
-.env
-logs/
-target/
-dbt_packages/
-.vscode/
